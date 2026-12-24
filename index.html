@@ -503,7 +503,7 @@
                 <td>Шахматный турнир «Весна»</td>
                 <td>20.05.2026</td>
                 <td>Наличными</td>
-                <td><span class="badge badge-orange">Идет обучение</span></td>
+                <td><span class="badge badge-orange">Участие подтверждено</span></td>
                 <td><a href="#applications" class="link" onclick="openReview(event)">Оставить отзыв</a></td>
               </tr>
               <tr>
@@ -511,7 +511,7 @@
                 <td>Волейбольная лига</td>
                 <td>01.06.2026</td>
                 <td>Наличными</td>
-                <td><span class="badge badge-green">Обучение завершено</span></td>
+                <td><span class="badge badge-green">Турнир завершён</span></td>
                 <td><a href="#applications" class="link" onclick="openReview(event)">Оставить отзыв</a></td>
               </tr>
             </tbody>
@@ -612,8 +612,8 @@
                 <td>
                   <select class="status-select" onchange="changeStatus(this)">
                     <option value="Новая" selected>Новая</option>
-                    <option value="Идет обучение">Идет обучение</option>
-                    <option value="Обучение завершено">Обучение завершено</option>
+                    <option value="Участие подтверждено">Участие подтверждено</option>
+                    <option value="Турнир завершён">Турнир завершён</option>
                   </select>
                 </td>
               </tr>
@@ -623,12 +623,12 @@
                 <td>Шахматный турнир «Весна»</td>
                 <td>20.05.2026</td>
                 <td>Наличными</td>
-                <td><span class="badge badge-orange">Идет обучение</span></td>
+                <td><span class="badge badge-orange">Участие подтверждено</span></td>
                 <td>
                   <select class="status-select" onchange="changeStatus(this)">
                     <option value="Новая">Новая</option>
-                    <option value="Идет обучение" selected>Идет обучение</option>
-                    <option value="Обучение завершено">Обучение завершено</option>
+                    <option value="Участие подтверждено" selected>Участие подтверждено</option>
+                    <option value="Турнир завершён">Турнир завершён</option>
                   </select>
                 </td>
               </tr>
@@ -638,12 +638,12 @@
                 <td>Волейбольная лига</td>
                 <td>01.06.2026</td>
                 <td>Наличными</td>
-                <td><span class="badge badge-green">Обучение завершено</span></td>
+                <td><span class="badge badge-green">Турнир завершён</span></td>
                 <td>
                   <select class="status-select" onchange="changeStatus(this)">
                     <option value="Новая">Новая</option>
-                    <option value="Идет обучение">Идет обучение</option>
-                    <option value="Обучение завершено" selected>Обучение завершено</option>
+                    <option value="Участие подтверждено">Участие подтверждено</option>
+                    <option value="Турнир завершён" selected>Турнир завершён</option>
                   </select>
                 </td>
               </tr>
@@ -813,7 +813,7 @@
       badge.className = 'badge';
 
       if (val === 'Новая') badge.classList.add('badge-blue');
-      else if (val === 'Идет обучение') badge.classList.add('badge-orange');
+      else if (val === 'Участие подтверждено') badge.classList.add('badge-orange');
       else badge.classList.add('badge-green');
     }
 

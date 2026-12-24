@@ -160,7 +160,7 @@ function changeStatus(select) {
   badge.className = 'badge';
 
   if (val === 'Новая') badge.classList.add('badge-blue');
-  else if (val === 'Идет обучение') badge.classList.add('badge-orange');
+  else if (val === 'Участие подтверждено') badge.classList.add('badge-orange');
   else badge.classList.add('badge-green');
 }
 
