@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сеть.Турнир — организация и участие в турнирах</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script src="js/script.js"></script>
+
+  <main class="boards">
+
+    <section class="screen active" id="main">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир</span>
+        </a>
+        <nav class="nav">
+          <a href="#main" class="active">Главная</a>
+          <a href="#catalog">Каталог турниров</a>
+          <a href="#about">О нас</a>
+          <a href="#footer">Контакты</a>
+        </nav>
+        <a href="#login" class="btn btn-primary btn-sm">Войти</a>
+      </header>
+
+      <div class="hero">
+        <h1>Организуйте и участвуйте в турнирах</h1>
+        <p>Найдите подходящий турнир, подайте заявку онлайн и следите за статусом участия в личном кабинете.</p>
+        <form class="search" onsubmit="return false;">
+          <input type="text" placeholder="Найти турнир: футбол, шахматы, волейбол...">
+          <a href="#catalog" class="btn btn-primary">Найти</a>
+        </form>
+      </div>
+
+      <div class="block">
+        <h2>Популярные турниры</h2>
+        <p class="sub">Турниры, на которые уже открыта регистрация</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <img src="images/8.jpg" alt="Юный футболист" class="card-img">
+            <div class="card-body">
+              <span class="badge badge-green">Регистрация открыта</span>
+              <h3>Кубок города по футболу</h3>
+              <p class="meta">12 мая 2026 · Астрахань · Стадион «Центральный»</p>
+              <div class="price">2 500 ₽</div>
+              <div class="actions">
+                <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                <a href="#create" class="btn btn-primary btn-sm">Подать заявку</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/7.jpg" alt="Шахматный турнир" class="card-img">
+            <div class="card-body">
+              <span class="badge badge-green">Регистрация открыта</span>
+              <h3>Шахматный турнир «Весна»</h3>
+              <p class="meta">20 мая 2026 · Астрахань · Шахматный клуб</p>
+              <div class="price">800 ₽</div>
+              <div class="actions">
+                <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                <a href="#create" class="btn btn-primary btn-sm">Подать заявку</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/6.jpg" alt="Волейбольная лига" class="card-img">
+            <div class="card-body">
+              <span class="badge badge-orange">Идет регистрация</span>
+              <h3>Волейбольная лига</h3>
+              <p class="meta">1 июня 2026 · Астрахань · СК «Звездный»</p>
+              <div class="price">1 200 ₽</div>
+              <div class="actions">
+                <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                <a href="#create" class="btn btn-primary btn-sm">Подать заявку</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="block" id="about">
+        <h2>Почему выбирают нас</h2>
+        <p class="sub">Удобный сервис для участников и организаторов турниров</p>
+
+        <div class="grid-4">
+          <div class="adv">
+            <div class="adv-num">01</div>
+            <h3>Онлайн-заявки</h3>
+            <p class="meta">Подача заявки на турнир за несколько минут.</p>
+          </div>
+          <div class="adv">
+            <div class="adv-num">02</div>
+            <h3>Проверенные организаторы</h3>
+            <p class="meta">Турниры от организаторов, прошедших проверку.</p>
+          </div>
+          <div class="adv">
+            <div class="adv-num">03</div>
+            <h3>Календарь турниров</h3>
+            <p class="meta">Все события в одном месте с датами и статусами.</p>
+          </div>
+          <div class="adv">
+            <div class="adv-num">04</div>
+            <h3>Поддержка 24/7</h3>
+            <p class="meta">Поможем с заявкой и ответим на вопросы.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2>Отзывы участников</h2>
+        <p class="sub">Что говорят пользователи платформы</p>
+
+        <div class="grid-3">
+          <div class="review">
+            <p>«Удобно, что заявку можно подать онлайн и сразу видеть её статус».</p>
+            <b>Иван Петров</b>
+            <span>Участник турнира по футболу</span>
+          </div>
+          <div class="review">
+            <p>«Нашел шахматный турнир за пару минут, всё понятно и просто».</p>
+            <b>Анна Смирнова</b>
+            <span>Участник шахматного турнира</span>
+          </div>
+          <div class="review">
+            <p>«Организатор быстро подтвердил заявку, статус обновился в кабинете».</p>
+            <b>Олег Кузнецов</b>
+            <span>Капитан волейбольной команды</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-wrap">
+        <div class="cta">
+          <h2>Готовы участвовать в турнире?</h2>
+          <p>Зарегистрируйтесь и подайте первую заявку онлайн.</p>
+          <a href="#register" class="btn btn-orange">Зарегистрироваться</a>
+        </div>
+      </div>
+
+      <footer class="footer" id="footer">
+        <div>
+          <h4>Сеть.Турнир</h4>
+          <p>Онлайн-платформа для организации и участия в турнирах.</p>
+        </div>
+        <div>
+          <h4>Навигация</h4>
+          <a href="#main">Главная</a>
+          <a href="#catalog">Каталог турниров</a>
+          <a href="#about">О нас</a>
+          <a href="#footer">Контакты</a>
+        </div>
+        <div>
+          <h4>Категории</h4>
+          <a href="#catalog">Футбол</a>
+          <a href="#catalog">Шахматы</a>
+          <a href="#catalog">Волейбол</a>
+          <a href="#catalog">Баскетбол</a>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>г. Астрахань, ул. Примерная, 10</p>
+          <p>+7 (900) 000-00-00</p>
+          <p>info@set-turnir.ru</p>
+        </div>
+      </footer>
+    </section>
+
+    <section class="screen" id="catalog">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир</span>
+        </a>
+        <nav class="nav">
+          <a href="#main">Главная</a>
+          <a href="#catalog" class="active">Каталог турниров</a>
+          <a href="#about">О нас</a>
+          <a href="#footer">Контакты</a>
+        </nav>
+        <a href="#login" class="btn btn-primary btn-sm">Войти</a>
+      </header>
+
+      <div class="block">
+        <h2>Каталог турниров</h2>
+        <p class="sub">Выберите вид спорта, дату и стоимость участия</p>
+
+        <div class="catalog">
+          <aside class="filters">
+            <div class="f-group">
+              <h4>Вид спорта</h4>
+              <label class="check"><input type="checkbox" class="f-sport" value="football" checked> Футбол</label>
+              <label class="check"><input type="checkbox" class="f-sport" value="chess"> Шахматы</label>
+              <label class="check"><input type="checkbox" class="f-sport" value="volleyball"> Волейбол</label>
+              <label class="check"><input type="checkbox" class="f-sport" value="basketball"> Баскетбол</label>
+            </div>
+
+            <div class="f-group">
+              <h4>Стоимость, ₽</h4>
+              <div class="range">
+                <input id="priceFrom" type="text" placeholder="от 0">
+                <input id="priceTo" type="text" placeholder="до 5000">
+              </div>
+            </div>
+
+            <div class="f-group">
+              <h4>Дата проведения</h4>
+              <label class="check"><input type="checkbox" class="f-date" value="2026-05"> Май 2026</label>
+              <label class="check"><input type="checkbox" class="f-date" value="2026-06"> Июнь 2026</label>
+              <label class="check"><input type="checkbox" class="f-date" value="2026-07"> Июль 2026</label>
+            </div>
+
+            <div class="f-group">
+              <h4>Статус</h4>
+              <label class="check"><input type="checkbox" class="f-status" value="open" checked> Регистрация открыта</label>
+              <label class="check"><input type="checkbox" class="f-status" value="progress"> Идет</label>
+              <label class="check"><input type="checkbox" class="f-status" value="done"> Завершен</label>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-block" onclick="applyFilters()">Применить фильтры</button>
+            <button type="button" class="btn btn-ghost btn-block" onclick="resetFilters()">Сбросить</button>
+          </aside>
+
+          <div class="grid-2" id="catalogGrid">
+            <article class="card card-row" data-sport="football" data-date="2026-05" data-status="open" data-price="2500">
+              <img src="images/8.jpg" alt="Кубок города по футболу" class="card-side-img">
+              <div class="card-body">
+                <span class="badge badge-green">Регистрация открыта</span>
+                <h3>Кубок города по футболу</h3>
+                <p class="meta">12 мая 2026 · Астрахань</p>
+                <p class="meta">Футбол · 8 команд</p>
+                <div class="price">2 500 ₽</div>
+                <div class="actions">
+                  <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                  <a href="#create" class="btn btn-primary btn-sm">Заявка</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-row" data-sport="chess" data-date="2026-05" data-status="open" data-price="800">
+              <img src="images/7.jpg" alt="Шахматный турнир Весна" class="card-side-img">
+              <div class="card-body">
+                <span class="badge badge-green">Регистрация открыта</span>
+                <h3>Шахматный турнир «Весна»</h3>
+                <p class="meta">20 мая 2026 · Астрахань</p>
+                <p class="meta">Шахматы · 32 участника</p>
+                <div class="price">800 ₽</div>
+                <div class="actions">
+                  <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                  <a href="#create" class="btn btn-primary btn-sm">Заявка</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-row" data-sport="volleyball" data-date="2026-06" data-status="progress" data-price="1200">
+              <img src="images/6.jpg" alt="Волейбольная лига" class="card-side-img">
+              <div class="card-body">
+                <span class="badge badge-orange">Идет регистрация</span>
+                <h3>Волейбольная лига</h3>
+                <p class="meta">1 июня 2026 · Астрахань</p>
+                <p class="meta">Волейбол · 6 команд</p>
+                <div class="price">1 200 ₽</div>
+                <div class="actions">
+                  <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                  <a href="#create" class="btn btn-primary btn-sm">Заявка</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-row" data-sport="basketball" data-date="2026-06" data-status="open" data-price="1800">
+              <img src="images/5.jpg" alt="Баскетбольный кубок" class="card-side-img">
+              <div class="card-body">
+                <span class="badge badge-green">Регистрация открыта</span>
+                <h3>Баскетбольный кубок</h3>
+                <p class="meta">15 июня 2026 · Астрахань</p>
+                <p class="meta">Баскетбол · 8 команд</p>
+                <div class="price">1 800 ₽</div>
+                <div class="actions">
+                  <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                  <a href="#create" class="btn btn-primary btn-sm">Заявка</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-row" data-sport="chess" data-date="2026-06" data-status="progress" data-price="1000">
+              <img src="images/4.jpg" alt="Летний шахматный марафон" class="card-side-img">
+              <div class="card-body">
+                <span class="badge badge-orange">Идет</span>
+                <h3>Летний шахматный марафон</h3>
+                <p class="meta">25 июня 2026 · Астрахань</p>
+                <p class="meta">Шахматы · 64 участника</p>
+                <div class="price">1 000 ₽</div>
+                <div class="actions">
+                  <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                  <a href="#create" class="btn btn-primary btn-sm">Заявка</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-row" data-sport="football" data-date="2026-04" data-status="done" data-price="2000">
+              <img src="images/2.jpg" alt="Кубок области по футболу" class="card-side-img">
+              <div class="card-body">
+                <span class="badge badge-red">Завершен</span>
+                <h3>Кубок области по футболу</h3>
+                <p class="meta">10 апреля 2026 · Астрахань</p>
+                <p class="meta">Футбол · 12 команд</p>
+                <div class="price">2 000 ₽</div>
+                <div class="actions">
+                  <a href="#detail" class="btn btn-ghost btn-sm">Подробнее</a>
+                  <span class="btn btn-ghost btn-sm btn-disabled">Завершен</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="detail">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир</span>
+        </a>
+        <nav class="nav">
+          <a href="#main">Главная</a>
+          <a href="#catalog" class="active">Каталог турниров</a>
+          <a href="#about">О нас</a>
+          <a href="#footer">Контакты</a>
+        </nav>
+        <a href="#login" class="btn btn-primary btn-sm">Войти</a>
+      </header>
+
+      <div class="block">
+        <div class="breadcrumbs">
+          <a href="#main">Главная</a> / <a href="#catalog">Каталог турниров</a> / Кубок города по футболу
+        </div>
+        <h1 class="page-title">Кубок города по футболу</h1>
+        <p class="sub">12 мая 2026 · Астрахань · Стадион «Центральный»</p>
+
+        <div class="detail">
+          <div>
+            <img src="images/1.jpg" alt="Кубок города по футболу" class="detail-img">
+            <h2>Описание турнира</h2>
+            <p class="meta">
+              Городской футбольный турнир среди любительских команд. В программе — групповой этап,
+              полуфиналы и финал. К участию приглашаются команды от 16 лет. Регистрация открыта до 5 мая 2026 года.
+            </p>
+            <h2>Условия участия</h2>
+            <p class="meta">
+              Состав команды — до 15 человек. Организационный взнос — 2 500 ₽.
+              Оплата наличными или переводом по номеру телефона.
+            </p>
+          </div>
+
+          <aside class="info-box">
+            <span class="badge badge-green">Регистрация открыта</span>
+            <div class="price price-lg">2 500 ₽</div>
+            <p class="meta"><b>Дата:</b> 12 мая 2026</p>
+            <p class="meta"><b>Место:</b> Стадион «Центральный»</p>
+            <p class="meta"><b>Вид спорта:</b> Футбол</p>
+            <p class="meta"><b>Организатор:</b> Городская федерация футбола</p>
+            <a href="#create" class="btn btn-primary btn-block">Подать заявку</a>
+            <button type="button" class="btn btn-ghost btn-block" onclick="toggleFav(this)">Добавить в избранное</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="register">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир</span>
+        </a>
+        <nav class="nav">
+          <a href="#main">Главная</a>
+          <a href="#catalog">Каталог турниров</a>
+          <a href="#about">О нас</a>
+          <a href="#footer">Контакты</a>
+        </nav>
+      </header>
+
+      <div class="block auth-block">
+        <h2 class="center">Регистрация</h2>
+        <p class="sub center">Создайте аккаунт, чтобы подавать заявки на турниры</p>
+
+        <form class="form-narrow" onsubmit="return false;">
+          <div class="field">
+            <label for="regLogin">Логин</label>
+            <input id="regLogin" type="text" placeholder="Например, player2026">
+            <span class="hint">Латиница и цифры, не менее 6 символов</span>
+          </div>
+
+          <div class="field">
+            <label for="regPass">Пароль</label>
+            <input id="regPass" type="password" placeholder="Минимум 8 символов">
+          </div>
+
+          <div class="field">
+            <label for="regFio">ФИО</label>
+            <input id="regFio" type="text" placeholder="Иванов Иван Иванович">
+          </div>
+
+          <div class="field">
+            <label for="regPhone">Телефон</label>
+            <input id="regPhone" type="text" placeholder="8(XXX)XXX-XX-XX">
+          </div>
+
+          <div class="field">
+            <label for="regEmail">Электронная почта</label>
+            <input id="regEmail" type="email" placeholder="player@example.ru">
+          </div>
+
+          <button type="button" class="btn btn-primary btn-block" onclick="createUser()">Создать пользователя</button>
+          <p id="regMsg" class="msg"></p>
+          <p class="center-note">Уже зарегистрированы? <a href="#login">Войти</a></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="screen" id="login">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир</span>
+        </a>
+        <nav class="nav">
+          <a href="#main">Главная</a>
+          <a href="#catalog">Каталог турниров</a>
+          <a href="#about">О нас</a>
+          <a href="#footer">Контакты</a>
+        </nav>
+      </header>
+
+      <div class="block auth-block">
+        <h2 class="center">Авторизация</h2>
+        <p class="sub center">Войдите в личный кабинет участника</p>
+
+        <form class="form-narrow form-short" onsubmit="return false;">
+          <div class="field">
+            <label for="loginName">Логин</label>
+            <input id="loginName" type="text" placeholder="Введите логин">
+          </div>
+
+          <div class="field">
+            <label for="loginPass">Пароль</label>
+            <input id="loginPass" type="password" placeholder="Введите пароль">
+          </div>
+
+          <button type="button" class="btn btn-primary btn-block" onclick="loginUser()">Войти</button>
+          <p id="loginMsg" class="msg"></p>
+          <p class="center-note">Еще не зарегистрированы? <a href="#register">Регистрация</a></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="screen" id="applications">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир</span>
+        </a>
+        <nav class="nav">
+          <a href="#applications" class="active">Мои заявки</a>
+          <a href="#create">Новая заявка</a>
+          <a href="#main">Выход</a>
+        </nav>
+      </header>
+
+      <div class="block">
+        <h2>Мои заявки</h2>
+        <p class="sub">Здесь отображаются заявки на участие в турнирах</p>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>№</th>
+                <th>Турнир</th>
+                <th>Дата</th>
+                <th>Оплата</th>
+                <th>Статус</th>
+                <th>Действие</th>
+              </tr>
+            </thead>
+            <tbody id="applicationsBody">
+              <tr>
+                <td>1</td>
+                <td>Кубок города по футболу</td>
+                <td>12.05.2026</td>
+                <td>Перевод по номеру телефона</td>
+                <td><span class="badge badge-blue">Новая</span></td>
+                <td><a href="#applications" class="link" onclick="openReview(event)">Оставить отзыв</a></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Шахматный турнир «Весна»</td>
+                <td>20.05.2026</td>
+                <td>Наличными</td>
+                <td><span class="badge badge-orange">Идет обучение</span></td>
+                <td><a href="#applications" class="link" onclick="openReview(event)">Оставить отзыв</a></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Волейбольная лига</td>
+                <td>01.06.2026</td>
+                <td>Наличными</td>
+                <td><span class="badge badge-green">Обучение завершено</span></td>
+                <td><a href="#applications" class="link" onclick="openReview(event)">Оставить отзыв</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <a href="#create" class="btn btn-primary">Сформировать заявку</a>
+
+        <div class="review-box" id="reviewBox" style="display: none;">
+          <h3>Отзыв о качестве услуг</h3>
+          <textarea id="reviewText" placeholder="Напишите ваш отзыв о турнире..."></textarea>
+          <button type="button" class="btn btn-primary btn-sm" onclick="sendReview()">Отправить отзыв</button>
+          <p id="reviewMsg" class="msg"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="create">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир</span>
+        </a>
+        <nav class="nav">
+          <a href="#applications">Мои заявки</a>
+          <a href="#create" class="active">Новая заявка</a>
+          <a href="#main">Выход</a>
+        </nav>
+      </header>
+
+      <div class="block">
+        <h2>Формирование заявки</h2>
+        <p class="sub">Укажите турнир, желаемую дату начала и способ оплаты</p>
+
+        <form class="form-narrow form-left" onsubmit="return false;">
+          <div class="field">
+            <label for="turnirName">Наименование турнира</label>
+            <input id="turnirName" type="text" placeholder="Например, Кубок города по футболу">
+          </div>
+
+          <div class="field">
+            <label for="turnirDate">Желаемая дата начала</label>
+            <input id="turnirDate" type="text" placeholder="ДД.ММ.ГГГГ">
+          </div>
+
+          <div class="field">
+            <label>Способ оплаты</label>
+            <div class="radios">
+              <label><input type="radio" name="pay" value="Наличными" checked> Наличными</label>
+              <label><input type="radio" name="pay" value="Перевод по номеру телефона"> Перевод по номеру телефона</label>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-block" onclick="sendRequest()">Отправить</button>
+          <p id="createMsg" class="msg"></p>
+          <a href="#applications" class="btn btn-ghost btn-block">Назад к заявкам</a>
+        </form>
+      </div>
+    </section>
+
+    <section class="screen" id="admin">
+      <header class="topbar">
+        <a href="#main" class="logo">
+          <span class="logo-mark">С</span>
+          <span>Сеть.Турнир — Администратор</span>
+        </a>
+        <nav class="nav">
+          <a href="#admin" class="active">Все заявки</a>
+          <a href="#main">Выход</a>
+        </nav>
+      </header>
+
+      <div class="block">
+        <h2>Панель администратора</h2>
+        <p class="sub">Все заявки пользователей. Начальный статус — «Новая»</p>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>№</th>
+                <th>Пользователь</th>
+                <th>Турнир</th>
+                <th>Дата</th>
+                <th>Оплата</th>
+                <th>Статус</th>
+                <th>Изменить статус</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Иванов Иван</td>
+                <td>Кубок города по футболу</td>
+                <td>12.05.2026</td>
+                <td>Перевод</td>
+                <td><span class="badge badge-blue">Новая</span></td>
+                <td>
+                  <select class="status-select" onchange="changeStatus(this)">
+                    <option value="Новая" selected>Новая</option>
+                    <option value="Идет обучение">Идет обучение</option>
+                    <option value="Обучение завершено">Обучение завершено</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Петрова Анна</td>
+                <td>Шахматный турнир «Весна»</td>
+                <td>20.05.2026</td>
+                <td>Наличными</td>
+                <td><span class="badge badge-orange">Идет обучение</span></td>
+                <td>
+                  <select class="status-select" onchange="changeStatus(this)">
+                    <option value="Новая">Новая</option>
+                    <option value="Идет обучение" selected>Идет обучение</option>
+                    <option value="Обучение завершено">Обучение завершено</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Сидоров Олег</td>
+                <td>Волейбольная лига</td>
+                <td>01.06.2026</td>
+                <td>Наличными</td>
+                <td><span class="badge badge-green">Обучение завершено</span></td>
+                <td>
+                  <select class="status-select" onchange="changeStatus(this)">
+                    <option value="Новая">Новая</option>
+                    <option value="Идет обучение">Идет обучение</option>
+                    <option value="Обучение завершено" selected>Обучение завершено</option>
+                  </select>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // переключение экранов по хэшу
+    function handleHash() {
+      let id = window.location.hash.replace('#', '');
+      if (!id) id = 'main';
+
+      const target = document.getElementById(id) || document.getElementById('main');
+      const screens = document.querySelectorAll('.screen');
+      if (!target) return;
+
+      let screen = target.classList.contains('screen') ? target : target.closest('.screen');
+      if (!screen) screen = document.getElementById('main');
+
+      screens.forEach(s => s.classList.toggle('active', s === screen));
+
+      if (target !== screen) {
+        setTimeout(() => target.scrollIntoView(), 0);
+      } else {
+        window.scrollTo(0, 0);
+      }
+    }
+
+    window.addEventListener('hashchange', handleHash);
+    window.addEventListener('DOMContentLoaded', handleHash);
+
+    // создание пользователя с проверкой полей
+    function createUser() {
+      const login = document.getElementById('regLogin').value.trim();
+      const pass = document.getElementById('regPass').value.trim();
+      const fio = document.getElementById('regFio').value.trim();
+      const phone = document.getElementById('regPhone').value.trim();
+      const email = document.getElementById('regEmail').value.trim();
+      const msg = document.getElementById('regMsg');
+
+      const loginOk = /^[a-zA-Z0-9]{6,}$/.test(login);
+      const passOk = pass.length >= 8;
+      const fioOk = /^[А-Яа-яЁё\s]+$/.test(fio) && fio.length >= 5;
+      const phoneOk = /^8\(\d{3}\)\d{3}-\d{2}-\d{2}$/.test(phone);
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      if (!loginOk || !passOk || !fioOk || !phoneOk || !emailOk) {
+        msg.textContent = 'проверьте корректность заполнения полей';
+        msg.className = 'msg err';
+        return;
+      }
+
+      msg.textContent = 'пользователь успешно создан, переходим к входу';
+      msg.className = 'msg ok';
+      document.getElementById('loginName').value = login;
+
+      setTimeout(() => {
+        window.location.hash = '#login';
+      }, 500);
+    }
+
+    // авторизация пользователя или администратора
+    function loginUser() {
+      const login = document.getElementById('loginName').value.trim();
+      const pass = document.getElementById('loginPass').value.trim();
+      const msg = document.getElementById('loginMsg');
+
+      if (login === 'Admin' && pass === 'KorokNET') {
+        window.location.hash = '#admin';
+        return;
+      }
+
+      if (login.length < 6 || pass.length < 8) {
+        msg.textContent = 'некорректный логин или пароль';
+        msg.className = 'msg err';
+        return;
+      }
+
+      msg.textContent = 'вход выполнен';
+      msg.className = 'msg ok';
+      setTimeout(() => {
+        window.location.hash = '#applications';
+      }, 300);
+    }
+
+    // отправка заявки на участие в турнире
+    function sendRequest() {
+      const name = document.getElementById('turnirName').value.trim();
+      const date = document.getElementById('turnirDate').value.trim();
+      const msg = document.getElementById('createMsg');
+
+      if (!name || !date) {
+        msg.textContent = 'заполните наименование турнира и дату';
+        msg.className = 'msg err';
+        return;
+      }
+
+      const payRadio = document.querySelector('input[name="pay"]:checked');
+      const pay = payRadio ? payRadio.value : 'Наличными';
+      const tbody = document.getElementById('applicationsBody');
+      const rowNum = tbody.rows.length + 1;
+
+      const tr = document.createElement('tr');
+      tr.innerHTML =
+        '<td>' + rowNum + '</td>' +
+        '<td>' + escapeHtml(name) + '</td>' +
+        '<td>' + escapeHtml(date) + '</td>' +
+        '<td>' + pay + '</td>' +
+        '<td><span class="badge badge-blue">Новая</span></td>' +
+        '<td><a href="#applications" class="link" onclick="openReview(event)">Оставить отзыв</a></td>';
+      tbody.appendChild(tr);
+
+      document.getElementById('turnirName').value = '';
+      document.getElementById('turnirDate').value = '';
+      msg.textContent = 'заявка отправлена администратору';
+      msg.className = 'msg ok';
+
+      window.location.hash = '#applications';
+    }
+
+    // фильтрация каталога
+    function applyFilters() {
+      const sports = Array.from(document.querySelectorAll('.f-sport:checked')).map(cb => cb.value);
+      const dates = Array.from(document.querySelectorAll('.f-date:checked')).map(cb => cb.value);
+      const statuses = Array.from(document.querySelectorAll('.f-status:checked')).map(cb => cb.value);
+      const from = parseInt(document.getElementById('priceFrom').value, 10);
+      const to = parseInt(document.getElementById('priceTo').value, 10);
+
+      document.querySelectorAll('#catalogGrid .card-row').forEach(card => {
+        const sport = card.dataset.sport;
+        const date = card.dataset.date;
+        const status = card.dataset.status;
+        const price = parseInt(card.dataset.price, 10);
+
+        let ok = true;
+        if (sports.length && !sports.includes(sport)) ok = false;
+        if (dates.length && !dates.includes(date)) ok = false;
+        if (statuses.length && !statuses.includes(status)) ok = false;
+        if (!isNaN(from) && price < from) ok = false;
+        if (!isNaN(to) && price > to) ok = false;
+
+        card.style.display = ok ? '' : 'none';
+      });
+    }
+
+    // сброс фильтров
+    function resetFilters() {
+      document.querySelectorAll('.f-sport, .f-date, .f-status').forEach(cb => cb.checked = false);
+      document.getElementById('priceFrom').value = '';
+      document.getElementById('priceTo').value = '';
+      document.querySelectorAll('#catalogGrid .card-row').forEach(card => card.style.display = '');
+    }
+
+    // смена статуса заявки администратором
+    function changeStatus(select) {
+      const row = select.closest('tr');
+      const badge = row.querySelector('.badge');
+      if (!badge) return;
+
+      const val = select.value;
+      badge.textContent = val;
+      badge.className = 'badge';
+
+      if (val === 'Новая') badge.classList.add('badge-blue');
+      else if (val === 'Идет обучение') badge.classList.add('badge-orange');
+      else badge.classList.add('badge-green');
+    }
+
+    // открытие формы отзыва
+    function openReview(event) {
+      if (event) event.preventDefault();
+      const box = document.getElementById('reviewBox');
+      if (!box) return;
+      box.style.display = 'block';
+      box.scrollIntoView();
+    }
+
+    // отправка отзыва
+    function sendReview() {
+      const text = document.getElementById('reviewText').value.trim();
+      const msg = document.getElementById('reviewMsg');
+      if (!text) {
+        msg.textContent = 'введите текст отзыва';
+        msg.className = 'msg err';
+        return;
+      }
+      msg.textContent = 'спасибо, отзыв отправлен';
+      msg.className = 'msg ok';
+      document.getElementById('reviewText').value = '';
+    }
+
+    // кнопка избранного
+    function toggleFav(btn) {
+      if (btn.textContent === 'Добавить в избранное') {
+        btn.textContent = 'В избранном';
+      } else {
+        btn.textContent = 'Добавить в избранное';
+      }
+    }
+
+    // экранирование html
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, function(m) {
+        return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m];
+      });
+    }
+  </script>
+</body>
+</html>
